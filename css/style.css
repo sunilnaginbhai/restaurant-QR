@@ -60,6 +60,9 @@ body {
   color: var(--ink-ivory);
   line-height: 1.5;
   overflow-x: hidden;
+  width: 100vw;
+  max-width: 100vw;
+  min-width: 0;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -98,7 +101,9 @@ a {
    ============================================================ */
 .hero-screen {
   position: relative;
-  width: 100%;
+  width: 100vw;
+  max-width: 100vw;
+  min-width: 0;
   min-height: 100svh;
   min-height: 100dvh;
   display: flex;
@@ -141,6 +146,7 @@ a {
   z-index: 2;
   width: 100%;
   max-width: 540px;
+  margin-inline: auto;
   min-height: 100dvh;
   margin: 0 auto;
   padding:
@@ -521,6 +527,8 @@ a {
 .menu-view {
   position: fixed;
   inset: 0;
+  width: 100vw;
+  max-width: 100vw;
   z-index: 40;
   background-color: var(--surface-ivory);
   color: var(--ink-dark);
@@ -1689,5 +1697,124 @@ a {
 
   .review-card {
     width: min(82vw, 320px);
+  }
+}
+
+/* ============================================================
+   LANDING PAGE RESPONSIVE REBUILD
+   The welcome screen uses the full device width and keeps one
+   readable content column on phones. Wider layouts earn a grid.
+   ============================================================ */
+html,
+body {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+}
+
+body {
+  min-height: 100%;
+}
+
+.hero-screen {
+  width: 100vw;
+  max-width: none;
+  min-width: 0;
+  min-height: 100svh;
+  min-height: 100dvh;
+  overflow-x: clip;
+  overflow-y: auto;
+}
+
+.hero-inner {
+  width: min(100%, 620px);
+  max-width: 620px;
+  min-height: 100svh;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 28px);
+}
+
+.action-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 0;
+}
+
+.action-btn {
+  width: 100%;
+  min-width: 0;
+}
+
+.action-sublabel {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.action-btn-secondary {
+  min-height: 62px;
+}
+
+.review-strip {
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+.review-strip-head {
+  align-items: flex-end;
+}
+
+.review-viewport {
+  min-width: 0;
+}
+
+@media (min-width: 520px) {
+  .action-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .action-btn-primary,
+  .action-btn-wide {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 640px) {
+  .hero-inner {
+    width: min(100%, 620px);
+    max-width: 620px;
+    padding-inline: 24px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-inner {
+    padding-inline: 14px;
+  }
+
+  .brand-title {
+    font-size: clamp(1.65rem, 8.6vw, 2rem);
+  }
+
+  .brand-tagline {
+    font-size: 0.78rem;
+  }
+
+  .brand-meta-row {
+    gap: 4px;
+    font-size: 0.7rem;
+  }
+
+  .meta-pill {
+    padding-inline: 7px;
+  }
+
+  .action-btn-primary {
+    min-height: 60px;
+    padding-inline: 14px;
+  }
+
+  .action-btn-secondary {
+    min-height: 58px;
   }
 }
