@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Dashboard | Shree Khodiyar Digital Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+
+<body>
+  <section id="adminLogin" class="login-shell" aria-labelledby="loginTitle">
+    <div class="login-card">
+      <img src="assets/logo/logo.svg" alt="Shree Khodiyar logo" width="58" height="58" class="login-logo" />
+      <p class="login-kicker">Owner access</p>
+      <h1 id="loginTitle">Admin Dashboard</h1>
+      <p class="login-copy">Sign in to manage your digital menu.</p>
+      <form id="adminLoginForm" class="login-form">
+        <label class="field"><span>Phone number</span><input type="tel" id="adminPhone" inputmode="numeric" autocomplete="username" maxlength="10" placeholder="Enter phone number" required /></label>
+        <label class="field"><span>Password</span><input type="password" id="adminPassword" autocomplete="current-password" placeholder="Enter password" required /></label>
+        <p id="loginError" class="login-error" role="alert" hidden>Incorrect phone number or password.</p>
+        <button type="submit" class="btn btn-primary login-submit">Sign in</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="adminApp" hidden>
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <div class="admin-brand">
+        <img src="assets/logo/logo.svg" alt="Logo" width="38" height="38" class="admin-logo" />
+        <div>
+          <h1 class="admin-title">Owner Dashboard</h1>
+          <p class="admin-subtitle" id="adminRestName">Shree Khodiyar Kathiyawadi Dhaba</p>
+        </div>
+      </div>
+      <div class="admin-header-actions">
+        <a href="index.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Preview Menu ↗</a>
+        <button type="button" id="adminLogoutBtn" class="btn btn-outline">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <!-- Owner friendly status -->
+    <div class="notice-banner" role="status">
+      <strong>Your menu workspace:</strong> Changes are saved on this device and shown in your menu preview.
+      Update your restaurant details, dishes, categories, and reviews from here.
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="admin-tabs" role="tablist" aria-label="Dashboard sections">
+      <button type="button" role="tab" aria-selected="true" class="tab-btn is-active" data-tab="branding">Branding &amp;
+        Links</button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="items">Menu Items</button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="categories">Categories</button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="reviews">Reviews</button>
+    </nav>
+
+    <!-- TAB 1: BRANDING & LINKS -->
+    <section id="tab-branding" class="tab-panel is-active">
+      <form id="brandingForm" class="card form-grid">
+        <h2 class="section-title full">Restaurant Identity</h2>
+
+        <label class="field">
+          <span>Restaurant Name *</span>
+          <input type="text" id="bName" required />
+        </label>
+
+        <label class="field">
+          <span>Local / Gujarati Name</span>
+          <input type="text" id="bLocalName" />
+        </label>
+
+        <label class="field full">
+          <span>Tagline</span>
+          <input type="text" id="bTagline" />
+        </label>
+
+        <label class="field full">
+          <span>Address</span>
+          <input type="text" id="bAddress" />
+        </label>
+
+        <label class="field">
+          <span>Phone Number</span>
+          <input type="text" id="bPhone" />
+        </label>
+
+        <label class="field">
+          <span>Opening Hours</span>
+          <input type="text" id="bHours" />
+        </label>
+
+        <label class="field">
+          <span>Hero Image Path / URL</span>
+          <input type="text" id="bHeroImage" />
+          <img id="bHeroPreview" class="image-preview" alt="Hero preview" />
+        </label>
+
+        <label class="field">
+          <span>Logo Path / URL</span>
+          <input type="text" id="bLogo" />
+          <img id="bLogoPreview" class="image-preview logo-prev" alt="Logo preview" />
+        </label>
+
+        <h2 class="section-title full">Official Links</h2>
+
+        <label class="field full">
+          <span>Instagram Profile URL</span>
+          <input type="url" id="bInstagram" placeholder="https://www.instagram.com/yourhandle/" />
+        </label>
+
+        <label class="field full">
+          <span>Google Reviews URL</span>
+          <input type="url" id="bReviewsUrl" />
+        </label>
+
+        <label class="field full">
+          <span>Google Maps / Directions URL</span>
+          <input type="url" id="bMapsUrl" />
+        </label>
+
+        <h2 class="section-title full">Colour Palette</h2>
+        <div class="color-row full">
+          <label class="color-field"><span>Charcoal</span><input type="color" id="cCharcoal" /></label>
+          <label class="color-field"><span>Chilli Red</span><input type="color" id="cChilli" /></label>
+          <label class="color-field"><span>Saffron</span><input type="color" id="cSaffron" /></label>
+          <label class="color-field"><span>Warm Ivory</span><input type="color" id="cIvory" /></label>
+          <label class="color-field"><span>Olive Green</span><input type="color" id="cOlive" /></label>
+        </div>
+
+        <label class="field">
+          <span>Review Carousel Speed (seconds)</span>
+          <input type="number" id="bCarouselSpeed" min="12" max="90" />
+        </label>
+
+        <div class="form-actions full">
+          <button type="submit" class="btn btn-primary">Save Branding Changes</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- TAB 2: MENU ITEMS -->
+    <section id="tab-items" class="tab-panel" hidden>
+      <div class="panel-toolbar">
+        <h2 class="section-title">Menu Items (<span id="itemCountBadge">0</span>)</h2>
+        <button type="button" id="addItemBtn" class="btn btn-primary">+ Add Dish</button>
+      </div>
+      <div id="itemsList" class="stack-list"></div>
+    </section>
+
+    <!-- TAB 3: CATEGORIES -->
+    <section id="tab-categories" class="tab-panel" hidden>
+      <div class="panel-toolbar">
+        <h2 class="section-title">Categories</h2>
+        <button type="button" id="addCategoryBtn" class="btn btn-primary">+ Add Category</button>
+      </div>
+      <div id="categoriesList" class="stack-list"></div>
+    </section>
+
+    <!-- TAB 4: REVIEWS -->
+    <section id="tab-reviews" class="tab-panel" hidden>
+      <div class="panel-toolbar">
+        <h2 class="section-title">Customer Reviews</h2>
+        <button type="button" id="addReviewBtn" class="btn btn-primary">+ Add Review</button>
+      </div>
+      <div id="reviewsList" class="stack-list"></div>
+    </section>
+
+  </main>
+
+  <div id="editorModal" class="modal-backdrop" hidden>
+    <div class="editor-dialog" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+      <div class="editor-head">
+        <h2 id="editorTitle" class="section-title">Edit</h2>
+        <button type="button" id="editorCloseBtn" class="close-btn" aria-label="Close editor">&times;</button>
+      </div>
+      <form id="editorForm" class="editor-body"></form>
+    </div>
+  </div>
+
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="js/admin.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,448 @@
+{
+  "restaurant": {
+    "name": "Shree Khodiyar Kathiyawadi Dhaba",
+    "localName": "શ્રી ખોડિયાર કાઠિયાવાડી ઢાબા મોડાસા",
+    "tagline": "Authentic Kathiyawadi & Gujarati Flavours • Modasa",
+    "city": "Modasa, Gujarat",
+    "address": "GF - 1 to 20, Vande Matram Complex, Near Devraj Temple, Bajkot, Shamlaji Bypass Road, Modasa, Gujarat 383315",
+    "phone": "+91 63589 89090",
+    "hours": "Mon – Sun: 11:00 AM – 11:00 PM",
+    "priceRange": "₹200 – ₹400 per person",
+    "cuisineType": "100% Pure Vegetarian • Kathiyawadi & Gujarati",
+    "logo": "assets/logo/logo.svg",
+    "heroImage": "assets/images/hero.webp",
+    "rating": 4.2,
+    "reviewCount": 742,
+    "features": [
+      "9+ Complimentary Chutneys & Salads",
+      "100% Pure Veg",
+      "Free Parking",
+      "Family Friendly",
+      "Wheelchair Accessible"
+    ],
+    "theme": {
+      "charcoal": "#191713",
+      "chilli": "#C83224",
+      "saffron": "#E5A32F",
+      "ivory": "#FFF5E5",
+      "olive": "#59613B",
+      "mutedBrown": "#827263"
+    },
+    "links": {
+      "instagram": "https://www.instagram.com/shreekhodiyarkathiyawadimodasa/",
+      "instagramNote": "Replace with the official Modasa branch Instagram handle in admin.html",
+      "googleReviews": "https://maps.app.goo.gl/xqRJkVhDgFZ98up79",
+      "googleMaps": "https://maps.app.goo.gl/xqRJkVhDgFZ98up79"
+    },
+    "buttons": [
+      {
+        "id": "menu",
+        "label": "Explore Digital Menu",
+        "sublabel": "Fresh Kathiyawadi dishes & thalis",
+        "icon": "menu",
+        "style": "primary",
+        "action": "openMenu"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "sublabel": "Daily specials & reels",
+        "icon": "instagram",
+        "style": "secondary",
+        "action": "external"
+      },
+      {
+        "id": "reviews",
+        "label": "Google Reviews",
+        "sublabel": "4.2 ★ (742 reviews)",
+        "icon": "star",
+        "style": "secondary",
+        "action": "external"
+      },
+      {
+        "id": "directions",
+        "label": "Get Directions",
+        "sublabel": "Shamlaji Bypass, Modasa",
+        "icon": "map-pin",
+        "style": "secondary",
+        "action": "external"
+      }
+    ],
+    "carouselSpeedSeconds": 34
+  },
+  "categories": [
+    { "id": "all", "name": "All", "order": 1, "highlight": false },
+    { "id": "offers", "name": "Offers", "order": 2, "highlight": true },
+    { "id": "combos-thalis", "name": "Combos & Thalis", "order": 3, "highlight": false },
+    { "id": "main-course", "name": "Main Course", "order": 4, "highlight": false },
+    { "id": "starters", "name": "Starters", "order": 5, "highlight": false },
+    { "id": "soups", "name": "Soups", "order": 6, "highlight": false },
+    { "id": "breads", "name": "Breads", "order": 7, "highlight": false },
+    { "id": "rice-biryani", "name": "Rice & Biryani", "order": 8, "highlight": false },
+    { "id": "beverages", "name": "Beverages", "order": 9, "highlight": false },
+    { "id": "desserts", "name": "Desserts", "order": 10, "highlight": false },
+    { "id": "ice-cream", "name": "Ice Cream", "order": 11, "highlight": false }
+  ],
+  "items": [
+    {
+      "id": "kathiyawadi-royal-thali",
+      "name": "Special Kathiyawadi Thali",
+      "category": "combos-thalis",
+      "price": 249,
+      "originalPrice": 299,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.7,
+      "reviewCount": 148,
+      "badges": ["Bestseller", "Chef's Special"],
+      "description": "Our signature brass-platter feast bringing together authentic Kathiyawadi sabjis, smoky bajra rotlo with pure ghee, dal, rice, sweet churma ladoo, and complimentary chutneys.",
+      "images": [
+        "assets/images/kathiyawadi-thali.webp",
+        "assets/images/hero.webp",
+        "assets/images/ringan-bhartu-rotla.webp"
+      ],
+      "ingredients": ["Bajra Flour", "Desi Ghee", "Tomatoes", "Roasted Eggplant", "Toor Dal", "Basmati Rice", "Whole Wheat", "Fresh Spices"],
+      "portionSize": "1 Full Thali (Serves 1–2)",
+      "servingInfo": "Served hot on a traditional brass platter with unlimited complimentary pickles, chutneys & fresh salads.",
+      "allergens": ["Dairy (Ghee & Buttermilk)", "Gluten (Wheat)"],
+      "accompaniments": [
+        "2 Bajra Rotlas with Desi Ghee",
+        "2 Tawa Rotis",
+        "2 Kathiyawadi Sabjis (Sev Tameta & Ringan Olo)",
+        "Yellow Dal Tadka & Steamed Rice",
+        "1 Churma Ladoo",
+        "200 ml Masala Chaas",
+        "Roasted Papad",
+        "Fresh Kachumber Salad & Assorted Chutneys"
+      ],
+      "offer": {
+        "active": true,
+        "type": "fixed",
+        "label": "₹50 Off • Today's Special",
+        "startDate": "",
+        "endDate": ""
+      }
+    },
+    {
+      "id": "sev-tameta-nu-shaak",
+      "name": "Kathiyawadi Sev Tameta",
+      "category": "main-course",
+      "price": 140,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.6,
+      "reviewCount": 96,
+      "badges": ["Popular", "Spicy"],
+      "description": "Tangy, spiced tomato curry slow-cooked with mustard seeds, garlic, and pure ghee, generously crowned with crisp golden gram-flour sev and fresh coriander.",
+      "images": [
+        "assets/images/sev-tameta.webp",
+        "assets/images/hero.webp"
+      ],
+      "ingredients": ["Ripe Tomatoes", "Ratlami Sev", "Green Chillies", "Ginger-Garlic", "Mustard Seeds", "Coriander", "Pure Ghee"],
+      "portionSize": "300 ml Bowl (Serves 2)",
+      "servingInfo": "Best paired with hot Bajra Rotlo or Phulka Roti.",
+      "allergens": ["Dairy (Ghee)"],
+      "accompaniments": ["Assorted Complimentary Chutneys", "Sliced Red Onion & Lemon", "Green Chillies"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "ringan-no-olo-rotla",
+      "name": "Ringan no Olo & Bajra Rotla",
+      "category": "combos-thalis",
+      "price": 199,
+      "originalPrice": 230,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.8,
+      "reviewCount": 112,
+      "badges": ["Chef's Special", "Bestseller"],
+      "description": "Flame-roasted smoky eggplant mashed with fresh green garlic, tomatoes, and rustic spices, served alongside two handmade bajra rotlas melting with white butter and ghee.",
+      "images": [
+        "assets/images/ringan-bhartu-rotla.webp",
+        "assets/images/hero.webp"
+      ],
+      "ingredients": ["Charred Eggplant", "Green Garlic", "Millet Flour (Bajra)", "White Butter", "Desi Ghee", "Spring Onion", "Cumin"],
+      "portionSize": "1 Handi Olo + 2 Bajra Rotlas (Serves 1–2)",
+      "servingInfo": "Winter-inspired Kathiyawadi favourite prepared fresh on order.",
+      "allergens": ["Dairy (Butter & Ghee)"],
+      "accompaniments": ["200 ml Masala Chaas", "Jaggery (Gol)", "Roasted Green Chillies", "Red Onion Salad & Chutney"],
+      "offer": {
+        "active": true,
+        "type": "combo",
+        "label": "Combo Saver • Save ₹31",
+        "startDate": "",
+        "endDate": ""
+      }
+    },
+    {
+      "id": "lasaniya-batata",
+      "name": "Fiery Lasaniya Batata",
+      "category": "main-course",
+      "price": 160,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.5,
+      "reviewCount": 84,
+      "badges": ["Spicy", "Popular"],
+      "description": "Baby potatoes simmered in an intensely aromatic, fiery Kashmiri chilli and crushed-garlic Kathiyawadi gravy served bubbling hot in a brass kadhai.",
+      "images": [
+        "assets/images/lasaniya-batata.webp",
+        "assets/images/sev-tameta.webp"
+      ],
+      "ingredients": ["Baby Potatoes", "Fresh Garlic", "Kashmiri Red Chilli", "Cumin", "Coriander Powder", "Oil & Ghee"],
+      "portionSize": "320 ml Kadhai (Serves 2)",
+      "servingInfo": "Medium-to-high spice level. Request less spicy if preferred.",
+      "allergens": ["Dairy (Ghee garnish)"],
+      "accompaniments": ["Complementary Pickle & Salad", "Fresh Coriander & Lemon Wedge"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "dhaba-paneer-handi",
+      "name": "Dhaba Special Paneer Handi",
+      "category": "main-course",
+      "price": 220,
+      "originalPrice": 259,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.6,
+      "reviewCount": 73,
+      "badges": ["Popular"],
+      "description": "Soft cubes of fresh cottage cheese simmered in a rich tomato-cashew masala gravy, slow-finished in a copper handi with cream, ginger juliennes, and kasuri methi.",
+      "images": [
+        "assets/images/paneer-handi.webp"
+      ],
+      "ingredients": ["Fresh Paneer", "Tomatoes", "Cashews", "Fresh Cream", "Kasuri Methi", "Ginger", "Whole Spices"],
+      "portionSize": "350 ml Handi (Serves 2)",
+      "servingInfo": "Pairs wonderfully with Butter Tandoori Roti or Jeera Rice.",
+      "allergens": ["Dairy", "Tree Nuts (Cashew)"],
+      "accompaniments": ["Pickled Red Onions", "Mint-Coriander Chutney"],
+      "offer": {
+        "active": true,
+        "type": "percentage",
+        "label": "15% Off • Chef's Pick",
+        "startDate": "",
+        "endDate": ""
+      }
+    },
+    {
+      "id": "dal-tadka-desi-ghee",
+      "name": "Desi Ghee Dal Tadka",
+      "category": "main-course",
+      "price": 150,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.4,
+      "reviewCount": 68,
+      "badges": ["Bestseller"],
+      "description": "Comforting yellow lentils tempered with sizzling desi ghee, cumin, whole red chillies, hing, and roasted garlic.",
+      "images": [
+        "assets/images/kathiyawadi-thali.webp"
+      ],
+      "ingredients": ["Toor & Moong Dal", "Desi Ghee", "Whole Red Chilli", "Cumin", "Asafoetida (Hing)", "Garlic", "Turmeric"],
+      "portionSize": "300 ml Bowl (Serves 2)",
+      "servingInfo": "Ideal alongside Jeera Rice or Vagharli Khichdi.",
+      "allergens": ["Dairy (Ghee)"],
+      "accompaniments": ["Lemon Wedge", "Sliced Onions"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "masala-papad-starter",
+      "name": "Roasted Masala Papad",
+      "category": "starters",
+      "price": 45,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.3,
+      "reviewCount": 52,
+      "badges": ["Popular"],
+      "description": "Crispy flame-roasted urad dal papad generously topped with finely chopped onions, tomatoes, coriander, tangy chaat masala, and fresh lime.",
+      "images": [
+        "assets/images/kathiyawadi-thali.webp"
+      ],
+      "ingredients": ["Urad Dal Papad", "Red Onion", "Tomato", "Coriander", "Chaat Masala", "Sev", "Lime"],
+      "portionSize": "1 Large Papad",
+      "servingInfo": "Served crisp immediately upon preparation.",
+      "allergens": [],
+      "accompaniments": ["Green Mint Chutney"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "tomato-dhaba-soup",
+      "name": "Roasted Tomato Dhaba Soup",
+      "category": "soups",
+      "price": 110,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.2,
+      "reviewCount": 29,
+      "badges": ["New"],
+      "description": "Velvety slow-simmered roasted tomato soup finished with crushed black pepper, subtle garlic, and crisp toasted bread croutons.",
+      "images": [
+        "assets/images/sev-tameta.webp"
+      ],
+      "ingredients": ["Ripe Tomatoes", "Black Pepper", "Garlic", "Butter", "Croutons", "Coriander"],
+      "portionSize": "250 ml Bowl (Serves 1)",
+      "servingInfo": "Served piping hot as a light starter.",
+      "allergens": ["Dairy (Butter)", "Gluten (Croutons)"],
+      "accompaniments": ["Crunchy Croutons"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "bajra-rotla-ghee",
+      "name": "Handmade Bajra Rotla (Ghee)",
+      "category": "breads",
+      "price": 45,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.7,
+      "reviewCount": 124,
+      "badges": ["Bestseller"],
+      "description": "Thick, rustic hand-patted pearl millet flatbread cooked on a clay tawa over live flame and finished with a generous brush of warm desi ghee.",
+      "images": [
+        "assets/images/ringan-bhartu-rotla.webp"
+      ],
+      "ingredients": ["Pearl Millet Flour (Bajra)", "Desi Ghee", "Pinch of Salt"],
+      "portionSize": "1 Piece (Large)",
+      "servingInfo": "Gluten-free millet bread cooked fresh to order.",
+      "allergens": ["Dairy (Ghee)"],
+      "accompaniments": ["Served with Jaggery on request"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "masala-kadhi-khichdi",
+      "name": "Kathiyawadi Vagharli Khichdi",
+      "category": "rice-biryani",
+      "price": 170,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.6,
+      "reviewCount": 89,
+      "badges": ["Chef's Special"],
+      "description": "Soul-warming rice and lentil khichdi tempered with garlic, peanuts, cumin, whole spices, and vegetables, drenched in pure ghee.",
+      "images": [
+        "assets/images/kathiyawadi-thali.webp"
+      ],
+      "ingredients": ["Rice", "Moong Dal", "Desi Ghee", "Peanuts", "Garlic", "Seasonal Veggies", "Whole Spices"],
+      "portionSize": "350 g Bowl (Serves 1–2)",
+      "servingInfo": "Served alongside comforting Kathiyawadi kadhi.",
+      "allergens": ["Peanuts", "Dairy (Ghee)"],
+      "accompaniments": ["Gujarati Kadhi", "Roasted Papad", "Pickle"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "masala-chaas-copper",
+      "name": "Chilled Masala Chaas",
+      "category": "beverages",
+      "price": 40,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.8,
+      "reviewCount": 141,
+      "badges": ["Popular"],
+      "description": "Refreshing, velvety spiced buttermilk churned fresh daily and topped with toasted cumin powder, rock salt, fresh mint, and coriander.",
+      "images": [
+        "assets/images/masala-chaas.webp"
+      ],
+      "ingredients": ["Fresh Curd", "Roasted Cumin (Jeera)", "Black Salt", "Mint Leaves", "Coriander", "Ginger"],
+      "portionSize": "250 ml Copper Glass",
+      "servingInfo": "Served chilled to cool spicy Kathiyawadi curries.",
+      "allergens": ["Dairy"],
+      "accompaniments": [],
+      "offer": { "active": false }
+    },
+    {
+      "id": "churma-ladoo-ghee",
+      "name": "Desi Ghee Churma Ladoo",
+      "category": "desserts",
+      "price": 75,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.9,
+      "reviewCount": 134,
+      "badges": ["Bestseller", "Chef's Special"],
+      "description": "Golden-brown traditional wheat flour ladoos hand-rolled with jaggery, aromatic cardamom, nutmeg, pure desi ghee, poppy seeds, and slivered pistachios.",
+      "images": [
+        "assets/images/churma-ladoo.webp"
+      ],
+      "ingredients": ["Coarse Wheat Flour", "Jaggery", "Pure Desi Ghee", "Cardamom", "Nutmeg", "Pistachios", "Almonds", "Poppy Seeds"],
+      "portionSize": "2 Pieces (120 g)",
+      "servingInfo": "Praised by our Modasa guests as a must-try sweet finish.",
+      "allergens": ["Dairy (Ghee)", "Gluten (Wheat)", "Tree Nuts"],
+      "accompaniments": ["Warm Ghee Drizzle"],
+      "offer": { "active": false }
+    },
+    {
+      "id": "rajwadi-malai-kulfi",
+      "name": "Rajwadi Malai Kulfi",
+      "category": "ice-cream",
+      "price": 65,
+      "originalPrice": null,
+      "isVeg": true,
+      "available": true,
+      "rating": 4.5,
+      "reviewCount": 47,
+      "badges": ["New"],
+      "description": "Slow-reduced creamy milk kulfi infused with saffron strands, cardamom, and roasted pistachio pieces for a cool, royal finish.",
+      "images": [
+        "assets/images/churma-ladoo.webp"
+      ],
+      "ingredients": ["Full Cream Milk", "Saffron", "Cardamom", "Pistachios", "Sugar"],
+      "portionSize": "1 Matka / Slice",
+      "servingInfo": "Served chilled after your meal.",
+      "allergens": ["Dairy", "Tree Nuts"],
+      "accompaniments": [],
+      "offer": { "active": false }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-google-1",
+      "author": "Google Reviewer",
+      "rating": 5,
+      "text": "Best food at a very good price. 9 chutneys and 10 side dishes complimentary are very good in taste. Churma ladoo was also best!",
+      "dish": "Churma Ladoo & Chutneys",
+      "source": "Google Reviews",
+      "featured": true,
+      "isDemo": false
+    },
+    {
+      "id": "rev-google-2",
+      "author": "Google Reviewer",
+      "rating": 4,
+      "text": "Good taste with reasonable rates.",
+      "dish": "Kathiyawadi Meal",
+      "source": "Google Reviews",
+      "featured": true,
+      "isDemo": false
+    },
+    {
+      "id": "rev-google-3",
+      "author": "Google Reviewer",
+      "rating": 4,
+      "text": "Offers authentic Kathiyawadi food with good interiors and comfortable seating. Bajra rotlo and dal tadka were nice, with pickles, chutneys & parking available.",
+      "dish": "Bajra Rotlo & Dal Tadka",
+      "source": "Google Reviews",
+      "featured": true,
+      "isDemo": false
+    },
+    {
+      "id": "rev-demo-1",
+      "author": "Demo Review (Replace in Admin)",
+      "rating": 5,
+      "text": "Replace this sample entry in the Owner Dashboard with your genuine Modasa guest review and their favourite dish.",
+      "dish": "Special Kathiyawadi Thali",
+      "source": "Demo Content",
+      "featured": true,
+      "isDemo": true
+    }
+  ]
+}

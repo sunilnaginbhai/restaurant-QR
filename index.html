@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#191713" />
+  <meta name="description" content="Shree Khodiyar Kathiyawadi Dhaba Modasa — Authentic Kathiyawadi & Gujarati pure vegetarian digital QR menu, reviews, Instagram and directions." />
+  <title>Shree Khodiyar Kathiyawadi Dhaba | Digital Menu</title>
+
+  <!-- Editorial & Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg" />
+  <link rel="preload" as="image" href="assets/images/hero.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ============================================================
+       LANDING / HERO SCREEN (100dvh mobile-first QR scan screen)
+       ============================================================ -->
+  <main id="heroScreen" class="hero-screen" aria-label="Restaurant welcome screen">
+    <div class="hero-bg" id="heroBg" role="presentation"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <!-- Brand Identity -->
+      <header class="hero-brand reveal reveal-1">
+        <div class="brand-logo-wrap">
+          <img id="restaurantLogo" class="brand-logo" src="assets/logo/logo.svg" alt="Shree Khodiyar Kathiyawadi Dhaba logo" width="68" height="68" />
+        </div>
+        <p id="restaurantLocalName" class="brand-local-name">શ્રી ખોડિયાર કાઠિયાવાડી ઢાબા મોડાસા</p>
+        <h1 id="restaurantName" class="brand-title">Shree Khodiyar Kathiyawadi Dhaba</h1>
+        <p id="restaurantTagline" class="brand-tagline">Authentic Kathiyawadi &amp; Gujarati Flavours • Modasa</p>
+        <div class="brand-meta-row" id="brandMetaRow">
+          <span class="meta-pill" id="metaRating">★ 4.2 (742)</span>
+          <span class="meta-dot" aria-hidden="true">•</span>
+          <span class="meta-pill" id="metaVeg">100% Pure Veg</span>
+          <span class="meta-dot" aria-hidden="true">•</span>
+          <span class="meta-pill" id="metaHours">11 AM – 11 PM</span>
+        </div>
+      </header>
+
+      <!-- Four Primary Action Buttons -->
+      <nav class="action-grid reveal reveal-2" id="primaryActions" aria-label="Primary actions">
+        <!-- Rendered dynamically by js/app.js from restaurant.json -->
+      </nav>
+
+      <!-- Customer Review Carousel -->
+      <section class="review-strip reveal reveal-3" aria-label="Customer reviews">
+        <div class="review-strip-head">
+          <span class="review-strip-label">Guest Voices</span>
+          <button type="button" id="carouselToggleBtn" class="carousel-toggle-btn" aria-pressed="false" aria-label="Pause review carousel">
+            <svg id="carouselToggleIcon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <rect x="6" y="5" width="4" height="14" rx="1"></rect>
+              <rect x="14" y="5" width="4" height="14" rx="1"></rect>
+            </svg>
+            <span id="carouselToggleText">Pause</span>
+          </button>
+        </div>
+        <div class="review-viewport" id="reviewViewport" tabindex="0" aria-live="off">
+          <div class="review-track" id="reviewTrack">
+            <!-- Rendered dynamically by js/reviews.js -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ============================================================
+       FULL-SCREEN DIGITAL MENU VIEW (SPA overlay, no page reload)
+       ============================================================ -->
+  <section id="menuView" class="menu-view" aria-label="Digital Menu" aria-hidden="true">
+    <!-- Sticky Top Header -->
+    <header class="menu-header">
+      <div class="menu-header-top">
+        <button type="button" id="backToHomeBtn" class="icon-btn back-btn" aria-label="Back to welcome screen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"></path>
+          </svg>
+          <span>Back</span>
+        </button>
+
+        <div class="menu-brand-compact">
+          <img id="menuLogo" src="assets/logo/logo.svg" alt="" width="28" height="28" class="menu-mini-logo" />
+          <div class="menu-brand-text">
+            <span id="menuRestaurantName" class="menu-title">Shree Khodiyar</span>
+            <span id="menuCuisineLine" class="menu-subtitle">100% Pure Veg • Modasa</span>
+          </div>
+        </div>
+
+        <button type="button" id="openSearchToggle" class="icon-btn search-toggle-btn" aria-label="Toggle menu search" aria-expanded="false">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="menu-search-wrap" id="menuSearchWrap">
+        <div class="search-field">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="menuSearchInput" placeholder="Search thali, sev tameta, rotla, chaas..." autocomplete="off" aria-label="Search menu items" />
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>&times;</button>
+        </div>
+      </div>
+
+      <!-- Sticky Category Filter Bar -->
+      <div class="category-bar" id="categoryBar" role="tablist" aria-label="Menu categories">
+        <!-- Rendered dynamically by js/menu.js -->
+      </div>
+    </header>
+
+    <!-- Scrollable Menu Body -->
+    <div class="menu-body" id="menuBody">
+      <!-- Special Offers Banner (auto-hidden if no active offers) -->
+      <div id="offersBanner" class="offers-banner" hidden>
+        <div class="offers-banner-content">
+          <span class="offers-eyebrow">Today's Specials</span>
+          <h2 id="offersBannerTitle" class="offers-banner-title">Active offers on our Kathiyawadi favourites</h2>
+          <p id="offersBannerText" class="offers-banner-text">Tap any highlighted dish to view full thali contents and accompaniments.</p>
+        </div>
+        <button type="button" id="viewOffersBtn" class="offers-banner-cta">View Offers</button>
+      </div>
+
+      <!-- Result Count / Info Strip -->
+      <div class="menu-info-bar">
+        <span id="menuCountText" class="menu-count">Showing dishes</span>
+        <span class="menu-complimentary-note">All prices in INR (₹)</span>
+      </div>
+
+      <!-- Dish Grid -->
+      <div id="menuGrid" class="menu-grid" role="list">
+        <!-- Rendered dynamically by js/menu.js -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="menuEmptyState" class="empty-state" hidden>
+        <p class="empty-title">No dishes match your search</p>
+        <p class="empty-desc">Try searching for Thali, Rotla, Paneer, or Chaas, or reset your filter.</p>
+        <button type="button" id="resetFilterBtn" class="reset-filter-btn">Show All Dishes</button>
+      </div>
+
+      <!-- Footer Info -->
+      <footer class="menu-footer">
+        <p id="footerAddress" class="footer-address"></p>
+        <p id="footerHoursPhone" class="footer-hours"></p>
+        <div class="footer-links">
+          <a id="footerMapsLink" href="#" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          <span aria-hidden="true">•</span>
+          <a href="admin.html">Owner Dashboard</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DISH DETAIL BOTTOM SHEET (mobile) / MODAL (desktop)
+       ============================================================ -->
+  <div id="dishModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalDishName" hidden>
+    <div class="modal-sheet" id="modalSheet">
+      <div class="sheet-drag-handle" aria-hidden="true"></div>
+      <button type="button" id="modalCloseBtn" class="modal-close-btn" aria-label="Close dish details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-scroll-area" id="modalScrollArea">
+        <!-- Swipeable Image Gallery -->
+        <div class="gallery-wrap" id="galleryWrap">
+          <div class="gallery-track" id="galleryTrack"></div>
+          <button type="button" class="gallery-nav prev" id="galleryPrev" aria-label="Previous photo" hidden>&#8249;</button>
+          <button type="button" class="gallery-nav next" id="galleryNext" aria-label="Next photo" hidden>&#8250;</button>
+          <div class="gallery-dots" id="galleryDots" aria-label="Image indicators"></div>
+          <span id="modalOfferTag" class="modal-offer-tag" hidden></span>
+        </div>
+
+        <!-- Dish Content -->
+        <div class="modal-body">
+          <div class="modal-top-meta">
+            <span id="modalVegIndicator" class="veg-indicator" aria-label="Vegetarian"></span>
+            <span id="modalAvailability" class="avail-pill">Available</span>
+            <div id="modalBadges" class="badge-list"></div>
+          </div>
+
+          <h2 id="modalDishName" class="modal-dish-name"></h2>
+
+          <div class="modal-price-rating-row">
+            <div class="modal-price-block">
+              <span id="modalPrice" class="modal-price"></span>
+              <span id="modalOriginalPrice" class="modal-original-price" hidden></span>
+            </div>
+            <div id="modalRating" class="modal-rating" hidden></div>
+          </div>
+
+          <p id="modalDescription" class="modal-description"></p>
+
+          <!-- Serving & Portion Info -->
+          <div class="detail-meta-grid" id="modalMetaGrid"></div>
+
+          <!-- Accompaniments / What's Included (great for Thalis!) -->
+          <div id="modalAccompanimentsBlock" class="detail-section" hidden>
+            <h3 class="detail-heading">What's Included / Accompaniments</h3>
+            <ul id="modalAccompanimentsList" class="accompaniments-list"></ul>
+          </div>
+
+          <!-- Ingredients -->
+          <div id="modalIngredientsBlock" class="detail-section" hidden>
+            <h3 class="detail-heading">Key Ingredients</h3>
+            <div id="modalIngredientsList" class="chip-list"></div>
+          </div>
+
+          <!-- Allergens -->
+          <div id="modalAllergensBlock" class="detail-section" hidden>
+            <h3 class="detail-heading">Allergen Information</h3>
+            <div id="modalAllergensList" class="chip-list allergen-chips"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (deferred, minimal, zero external dependencies) -->
+  <script src="js/reviews.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
