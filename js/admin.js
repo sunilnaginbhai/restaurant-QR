@@ -420,7 +420,7 @@
       r.carouselSpeedSeconds = Number(document.getElementById('bCarouselSpeed').value) || 34;
       saveLocal();
       fillBrandingForm();
-      showToast('Branding saved to LocalStorage');
+      showToast('Branding changes saved');
     });
 
     ['bHeroImage', 'bLogo'].forEach(id => {
