@@ -90,6 +90,11 @@
     if (metaRating && r.rating) {
       metaRating.textContent = `★ ${r.rating}${r.reviewCount ? ` (${r.reviewCount})` : ''}`;
     }
+    const reviewSummary = document.getElementById('reviewSummary');
+    if (reviewSummary && r.rating) {
+      reviewSummary.textContent = `${r.rating} out of 5${r.reviewCount ? ` from ${r.reviewCount} reviews` : ''}`;
+    }
+
     const metaHours = document.getElementById('metaHours');
     if (metaHours && r.hours) {
       metaHours.textContent = r.hours.replace('Mon – Sun: ', '');

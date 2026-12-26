@@ -367,7 +367,15 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   margin-bottom: 8px;
+}
+
+.review-heading-group {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
 }
 
 .review-strip-label {
@@ -377,6 +385,12 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-saffron);
+}
+
+.review-summary {
+  color: var(--ink-ivory-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
 }
 
 .carousel-toggle-btn {

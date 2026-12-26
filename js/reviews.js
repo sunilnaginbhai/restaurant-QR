@@ -52,7 +52,7 @@ window.ReviewsModule = (function () {
 
     if (!track || !viewport) return;
 
-    const featured = (reviews || []).filter(r => r.featured !== false);
+    const featured = (reviews || []).filter(r => r.featured !== false && !r.isDemo);
     if (featured.length === 0) {
       const strip = document.querySelector('.review-strip');
       if (strip) strip.hidden = true;
