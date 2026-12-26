@@ -1648,3 +1648,46 @@ a {
     overflow-x: auto;
   }
 }
+
+/* Narrow landing screens stay readable and scroll naturally. */
+@media (max-width: 639px) {
+  .hero-screen {
+    min-height: 100svh;
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .hero-inner {
+    min-height: 100svh;
+    height: auto;
+    justify-content: flex-start;
+    gap: clamp(14px, 2.4vh, 24px);
+    padding-bottom: max(28px, env(safe-area-inset-bottom));
+  }
+
+  .action-grid {
+    margin-top: 0;
+  }
+
+  .review-strip {
+    margin-top: 0;
+  }
+
+  .review-viewport {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .review-viewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .review-track {
+    animation: none;
+    transform: none !important;
+  }
+
+  .review-card {
+    width: min(82vw, 320px);
+  }
+}
